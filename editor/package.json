@@ -1,0 +1,28 @@
+{
+  "name": "blyx-matrix-diag-sum",
+  "displayName": "Matrix Diag Sum for Blyx",
+  "publisher": "RahulChaube",
+  "version": "0.1.1",
+  "description": "Sum the principal diagonal of a rectangular row-major matrix after validating its flattened length.",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "icon": "icon.png",
+  "homepage": "https://nest.blyx-lang.space/packages/matrix_diag_sum.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rahulchaube1/blyx-matrix-diag-sum.git"
+  },
+  "contributes": {
+    "snippets": [
+      {
+        "language": "blyx",
+        "path": "./snippets.json"
+      }
+    ]
+  }
+}

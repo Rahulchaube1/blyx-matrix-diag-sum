@@ -1,0 +1,12 @@
+{
+  "matrix_diag_sum": {
+    "prefix": "matrix_diag_sum",
+    "body": "matrix_diag_sum(${1:data}, ${2:rows}, ${3:cols})",
+    "description": "Matrix Diag Sum \u00b7 Sum the principal diagonal of a rectangular row-major matrix after validating its flattened length."
+  },
+  "Import matrix_diag_sum": {
+    "prefix": "use_matrix_diag_sum",
+    "body": "use vendor::matrix_diag_sum::matrix_diag_sum;",
+    "description": "Import the installed Matrix Diag Sum module"
+  }
+}
