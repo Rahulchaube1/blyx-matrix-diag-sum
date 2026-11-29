@@ -6,6 +6,9 @@ Sum the principal diagonal of a rectangular row-major matrix after validating it
 
 Scientific and numerical methods · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-matrix-diag-sum](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-matrix-diag-sum.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-matrix-diag-sum)
+
 ## Function
 
 ```blyx
